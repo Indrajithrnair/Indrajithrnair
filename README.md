@@ -1,12 +1,12 @@
-# Hi there! 👋 I'm Indrajith R. Nair
+# Hi there! I'm Indrajith R. Nair
 
-## 🚀 Full-Stack Developer & AI/ML Enthusiast
+## Full-Stack Developer & AI/ML Enthusiast
 
 Versatile developer with a strong foundation in both **full-stack web development** and **Artificial Intelligence**. Skilled in building scalable web applications with clean front-end designs and robust back-end architectures, while developing smart, data-driven solutions using machine learning, NLP, and deep learning techniques.
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 ### Software Developer Intern @ Linways Technologies
 *Kerala, India*
@@ -17,7 +17,7 @@ Versatile developer with a strong foundation in both **full-stack web developmen
 
 ---
 
-## 🎓 Education
+## Education
 
 **Master of Computer Applications (MCA)** - *Ongoing*
 - Marian College Kuttikkanam, Kerala
@@ -27,7 +27,7 @@ Versatile developer with a strong foundation in both **full-stack web developmen
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Languages
 - Python, Java, C, JavaScript
@@ -49,58 +49,58 @@ Versatile developer with a strong foundation in both **full-stack web developmen
 
 ---
 
-## 🎯 Featured Projects
+## Featured Projects
 
-### 🤖 Smart Document Formatter AI Agent
+### Smart Document Formatter AI Agent
 **Tech Stack:** FastAPI, React, LangChain, Groq API, Python-docx
 - AI-powered agentic web app that automatically formats Word and PDF documents based on natural language instructions
 - Integrated Groq API and LangChain to interpret user intent and execute complex formatting tasks efficiently
 - [GitHub Repository](https://github.com/Indrajithrnair/SmartDocumentFormatter)
 
-### 👤 DeepFace Facial Analysis
+### DeepFace Facial Analysis
 **Tech Stack:** Python, DeepFace, OpenCV, Jupyter
 - Facial recognition, emotion detection, age, gender, and race prediction
 - Real-time image processing and analysis using OpenCV
 - [GitHub Repository](https://github.com/Indrajithrnair/DeepFace-Analysis)
 
-### 📝 NLP Projects Collection
+### NLP Projects Collection
 **Tech Stack:** Python, NLTK, spaCy, Scikit-learn, GPT-2, Gradio
 - Text preprocessing, feature extraction, and AI story generation
 - Interactive interfaces for NLP models using Gradio
 - [GitHub Repository](https://github.com/Indrajithrnair/NLP-Projects)
 
-### 👥 Visitor Log System
+### Visitor Log System
 **Tech Stack:** Django, SQLite, HTML, CSS, Bootstrap
 - Visitor management system for residential communities
 - Role-based access control and secure admin interfaces
 - Custom database models for tracking entry/exit logs
 
-### 📚 Django Blog Application
+### Django Blog Application
 **Tech Stack:** Django, SQLite, Bootstrap
 - Full-featured blog with CRUD operations, user authentication, and content management
 
 ---
 
-## 🏆 Certifications & Achievements
+## Certifications & Achievements
 
-✅ Red Hat System Administration I (RH124) - Certificate of Attendance
-✅ Google NLP Badge - Proficiency in Natural Language Processing
-✅ Machine Learning Workshop - Participation Certificate
-✅ Machine Learning Course - Completed coursework focusing on ML fundamentals
-
----
-
-## 📊 Interests
-
-- 🤖 Generative AI & AI Agents
-- 🌐 Full-Stack Web Development
-- 📈 Machine Learning & Deep Learning
-- 🔍 NLP & RAG Pipelines
-- 🌍 Geopolitics & Emerging Technologies
+ Red Hat System Administration I (RH124) - Certificate of Attendance
+ Google NLP Badge - Proficiency in Natural Language Processing
+ Machine Learning Workshop - Participation Certificate
+ Machine Learning Course - Completed coursework focusing on ML fundamentals
 
 ---
 
-## 📫 Let's Connect!
+## Interests
+
+- Generative AI & AI Agents
+- Full-Stack Web Development
+- Machine Learning & Deep Learning
+- NLP & RAG Pipelines
+- Geopolitics & Emerging Technologies
+
+---
+
+## Let's Connect!
 
 - **LinkedIn:** [linkedin.com/in/indrajithrnair](https://linkedin.com/in/indrajithrnair)
 - **GitHub:** [@Indrajithrnair](https://github.com/Indrajithrnair)
